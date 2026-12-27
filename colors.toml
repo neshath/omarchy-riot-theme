@@ -1,0 +1,37 @@
+# Riot: Hot pink, for loud afternoons
+# For Omarchy 4.6. Built from a palette by jaimin (@jaimintf): #F9F9F7 #F9B1F8 #FF85CC #F8441F #141412
+
+mode = "light"
+
+accent = "#a51f00"
+selection = "#ff85cc"
+muted = "#886387"
+
+background = "#f9b1f8"
+dark_background = "#e9a5e8"
+darker_background = "#d999d8"
+lighter_background = "#e4a3e3"
+
+foreground = "#141412"
+dark_foreground = "#5a4559"
+light_foreground = "#0a0a08"
+bright_foreground = "#030302"
+
+red = "#a51f00"
+yellow = "#794900"
+orange = "#85401e"
+green = "#515903"
+cyan = "#015b73"
+blue = "#534c8e"
+magenta = "#96236e"
+brown = "#694323"
+
+bright_red = "#841801"
+bright_yellow = "#5f3800"
+bright_green = "#3f4501"
+bright_cyan = "#054659"
+bright_blue = "#413878"
+bright_magenta = "#7f015a"
+
+# The palette's own color for window borders; the accent above is tuned to stay readable as text
+hyprland_active_border = "#f8441f"
